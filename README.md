@@ -78,6 +78,7 @@
 
 * [pyfolio](https://github.com/quantopian/pyfolio) - 投资组合绩效分析
 * [empyrical](https://github.com/quantopian/empyrical) - 收益率与风险指标计算
+* [Strata](https://github.com/crxscent/strata-kit) - MT5 报告与交易信号审计（A–F 评级，标记网格/马丁），真实点差 tick 回测与蒙特卡洛，在线版 [stratatester.com](https://stratatester.com/?src=atrade)
 
 ### 定价与金融工程
 
