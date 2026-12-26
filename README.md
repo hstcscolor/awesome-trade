@@ -38,6 +38,7 @@
 * [Gekko](https://github.com/askmike/gekko) - Node.js 编写的比特币交易机器人
 * [StockSharp](https://github.com/StockSharp/StockSharp) - .NET 全资产算法交易平台
 * [Trump2Cash](https://github.com/maxbbraun/trump2cash) - 由 Trump 推文驱动的炒股机器人
+* [OpenGrid](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot) - Solana Jupiter 网格交易机器人示例，默认纸面交易，并可通过 OpenGrid 托管 MCP 使用免费的 Solana 纸面交易网格机器人
 
 ### 经纪商与交易所API
 
